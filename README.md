@@ -51,6 +51,11 @@ A serverless application that allows users to upload CSV and TXT files through a
 ### Screenshot 8
 ![Screenshot 8](Screenshot%202026-12-27%20203603.png)
 
+## AWS Architecture Diagram
+
+The following diagram illustrates the complete serverless file processing workflow using AWS services.
+
+![AWS Architecture](Serverless%20File%20Processing%20Pipeline.png)
 
 ## Project Status
 Successfully tested the end-to-end upload, compression, and metadata storage workflow.
