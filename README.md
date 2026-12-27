@@ -58,4 +58,4 @@ The following diagram illustrates the complete serverless file processing workfl
 
 
 ## Project Status
-Successfully tested the end-to-end upload, compression, and metadata storage workflow.
+Successfully tested the end-to-end workflow for CSV and TXT file uploads, automatic GZIP compression, S3 storage, and DynamoDB metadata tracking.
