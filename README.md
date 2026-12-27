@@ -25,6 +25,31 @@ A serverless application that allows users to upload CSV and TXT files through a
 6. The compressed file is stored in the processed S3 bucket.
 7. File details are saved in DynamoDB.
 8. The website retrieves and displays file information.
+## Project Screenshots
+
+### Screenshot 1
+![Screenshot 1](Screenshot%202026-12-27%20181108.png)
+
+### Screenshot 2
+![Screenshot 2](Screenshot%202026-12-27%20184914.png)
+
+### Screenshot 3
+![Screenshot 3](Screenshot%202026-12-27%20185013.png)
+
+### Screenshot 4
+![Screenshot 4](Screenshot%202026-12-27%20185043.png)
+
+### Screenshot 5
+![Screenshot 5](Screenshot%202026-12-27%20190756.png)
+
+### Screenshot 6
+![Screenshot 6](Screenshot%202026-12-27%20201506.png)
+
+### Screenshot 7
+![Screenshot 7](Screenshot%202026-12-27%20203306.png)
+
+### Screenshot 8
+![Screenshot 8](Screenshot%202026-12-27%20203603.png)
 
 
 ## Project Status
