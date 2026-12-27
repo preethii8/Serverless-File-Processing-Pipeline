@@ -1,5 +1,4 @@
 # Serverless-File-Processing-Pipeline
-
 ## Project Overview
 A serverless application that allows users to upload CSV and TXT files through a web interface. AWS automatically processes and compresses uploaded files and stores their metadata.
 
@@ -56,6 +55,7 @@ A serverless application that allows users to upload CSV and TXT files through a
 The following diagram illustrates the complete serverless file processing workflow using AWS services.
 
 ![AWS Architecture](Serverless%20File%20Processing%20Pipeline.png)
+
 
 ## Project Status
 Successfully tested the end-to-end upload, compression, and metadata storage workflow.
